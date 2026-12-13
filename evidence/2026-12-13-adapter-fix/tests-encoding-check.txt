@@ -1,0 +1,14 @@
+ok   "example.read"   adc:cexample.read
+ok   "example-read"   adc:cexample-read
+ok   "example_read"   adc:cexample_read
+ok   ""               adc:c
+ok   "a:b"            adc:ca%3Ab
+ok   "a*"             adc:ca%2A
+ok   "a%3Ab"          adc:ca%253Ab
+ok   "a%2Ab"          adc:ca%252Ab
+ok   "%"              adc:c%25
+ok   "日本"             adc:c%E6%97%A5%E6%9C%AC
+ok   "a b"            adc:ca%20b
+ok   "\ud800"         null
+12 identifiers, 11 encodable, distinct true, failures 0
+exit 0
