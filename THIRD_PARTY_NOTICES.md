@@ -1,13 +1,13 @@
 # Third-party notices
 
-Two files in this repository come from agentic-datacenter's `examples/command-gate-node/` (pinned at
+Two files in this repository, kept in several copies, come from agentic-datacenter's `examples/command-gate-node/` (pinned at
 `e51f9b9a0abfb69c5a2b879ac75672fa7a24fe20`), which is under the MIT License below. They keep their
 `SPDX-License-Identifier: MIT` headers.
 
 | File | Origin |
 |---|---|
-| `evidence/2026-11-29/adapter/adc-mandates.mjs` and the copy in `evidence/2026-12-12-reproduction/sdk-9.0.5/adapter/` | `examples/command-gate-node/mandates.mjs`, unchanged |
-| `evidence/2026-11-29/adapter/aps-adapter.mjs` and the copy in `evidence/2026-12-12-reproduction/sdk-9.0.5/adapter/` | `examples/command-gate-node/adapter.mjs`, with one import changed and the APS finding reported both ways |
+| `evidence/2026-11-29/adapter/adc-mandates.mjs`, the copy in `evidence/2026-12-12-reproduction/sdk-9.0.5/adapter/` and `adapter/adc-mandates.mjs` | `examples/command-gate-node/mandates.mjs`, unchanged |
+| `evidence/2026-11-29/adapter/aps-adapter.mjs`, the copy in `evidence/2026-12-12-reproduction/sdk-9.0.5/adapter/` and `adapter/aps-adapter.mjs` | `examples/command-gate-node/adapter.mjs`, with one import changed and the APS finding reported both ways |
 
 agentic-datacenter itself, which runs the scenarios, is under the Business Source License 1.1 and is not included here.
 The decision records under `evidence/` are outputs of evaluation runs of it.

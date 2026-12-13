@@ -1,0 +1,27 @@
+ok   a1 valid supersession, old contract                        adc=est/no aps=no/aps_outside_scope  agree
+ok   a2 valid supersession, new contract                        adc=est/holds aps=holds  agree
+ok   b1 cross-principal supersession, agent-a keeps its grant   adc=est/holds aps=holds  agree
+ok   b2 cross-principal supersession, agent-b                   adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   c1 supersession by an issuer without standing              adc=not-est/no aps=holds  differ (authority model)
+ok   d1 competing replacements, earlier one                     adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   d2 competing replacements, later one                       adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   e1 granted example.read, asks example-read                 adc=est/no aps=no/aps_outside_scope  agree
+ok   e2 granted example.read, asks example_read                 adc=est/no aps=no/aps_outside_scope  agree
+ok   e3 granted example.read, asks example.read                 adc=est/holds aps=holds  agree
+ok   f1 replaces another principal's empty statement, agent-b   adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   f2 replaces another principal's empty statement, agent-a   adc=est/no aps=no/aps_no_record  agree
+ok   g1 replacement whose target is missing                     adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   h1 replaces the same principal's empty statement           adc=est/holds aps=holds  agree
+ok   i1 replacement dated before its target, its contract       adc=est/holds aps=no/aps_no_record  differ (adapter policy)
+ok   i2 replacement dated before its target, target's contract  adc=est/no aps=no/aps_no_record  agree
+ok   j1 earlier grant, then a replacement of a missing target   adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   j2 own earlier grant, then a replacement of another principal's statement adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   j3 the other principal keeps its grant                     adc=est/holds aps=holds  agree
+ok   j4 chain with a replacement dated before its target, first grant adc=est/no aps=no/aps_no_record  agree
+ok   j5 chain with a replacement dated before its target, last replacement adc=est/holds aps=no/aps_no_record  differ (adapter policy)
+ok   k1 two independent roots, first                            adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   k2 two independent roots, second                           adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   k3 empty supersession reference                            adc=not-est/no aps=no/aps_no_record  differ (establishment only)
+ok   k4 repeated copy of one root statement                     adc=est/holds aps=holds  agree
+25 cases, 25 as declared, 13 where ADC and the adapter differ, 3 of them on whether authority holds
+exit 0

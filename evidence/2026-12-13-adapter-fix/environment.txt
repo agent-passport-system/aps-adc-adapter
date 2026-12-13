@@ -1,0 +1,7 @@
+node v22.23.5
+npm 10.9.9
+uv 0.11.32 (x86_64-unknown-linux-gnu)
+python 3.12.3 (the uv environment of each agentic-datacenter checkout)
+agent-passport-system 9.0.5
+agentic-datacenter e51f9b9a0abfb69c5a2b879ac75672fa7a24fe20 and cc96e6dc8d5a1a1364751e3644d506855351674a
+Linux x86_64

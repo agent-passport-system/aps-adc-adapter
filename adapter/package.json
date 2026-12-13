@@ -1,0 +1,12 @@
+{
+  "name": "aps-adc-adapter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Runs the Agent Passport System as a command_gate in agentic-datacenter",
+  "license": "Apache-2.0",
+  "type": "commonjs",
+  "dependencies": {
+    "agent-passport-system": "9.0.5",
+    "tsx": "^4.23.15"
+  }
+}
