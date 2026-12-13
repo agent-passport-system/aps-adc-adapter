@@ -1,0 +1,3 @@
+command_gate: passed the gate interface suite (command_gate, DECISION_ONLY)
+then, where systems most often go wrong, in a minute: agentic-datacenter gate advise command_gate
+next, a first result in a few minutes beside a built-in gate: agentic-datacenter bench run --tier quick --scenario OP-03 --jobs 4 --gate command_gate --gate static_allowlist --out build/first-command_gate

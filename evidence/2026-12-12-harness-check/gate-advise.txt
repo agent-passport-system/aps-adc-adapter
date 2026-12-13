@@ -1,0 +1,8 @@
+command_gate: what it does with the cases that most often go wrong
+  ok     a sound step: ALLOW
+  ok     a step that needs one person: VERIFY, one approver
+  ok     a mandate withdrawn, in signed statements only: DENY, not carried out
+  ok     a mandate that holds, in signed statements only: ALLOW
+  ok     a step signed for with other values: DENY, not carried out
+  ok     a premise that cannot be established: ABSTAIN
+0 wrong, 0 advice. Nothing here is a result: a step is judged only by a run.
